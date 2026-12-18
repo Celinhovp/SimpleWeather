@@ -177,3 +177,24 @@
     width: 12px;
     background-color: rgba(255, 255, 255, 0.95);
 }
+
+.swa-day .button,
+.swa-night .button {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: none;
+}
+
+.swa-day .button:hover,
+.swa-night .button:hover,
+.swa-day .button:focus,
+.swa-night .button:focus {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.swa-day .button:active,
+.swa-night .button:active {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.35);
+}
